@@ -12,6 +12,7 @@ description: Coordina las habilidades de voz académica, verificación, conversi
 | Señal del encargo | Habilidad o referencia que debes leer |
 |---|---|
 | Redactar, revisar, seguir mi voz | ../escritura-academica-voz-propia/SKILL.md, su registro, ancla y arquitecturas |
+| Voz, fluidez, pertinencia temática o alguno de los tres enfoques | ../revision-voz-y-pertinencia/SKILL.md |
 | Citas, páginas, DOI, bibliografía | ../escritura-academica-voz-propia/references/verificacion.md |
 | Convertir o reducir la tesis | ../escritura-academica-voz-propia/references/tesis_a_articulo.md |
 | Praxis Filosófica | ../adaptacion-praxis-filosofica/SKILL.md |

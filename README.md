@@ -13,3 +13,13 @@ En Codex, desde un proyecto que contenga este repositorio, di «Usa agente-escri
 En ChatGPT, descarga el repositorio, descomprime el ZIP y adjunta las habilidades y referencias pertinentes a un proyecto. Pega el contenido de .agents/skills/agente-escritura-academica/SKILL.md en las instrucciones del proyecto para activar la coordinación por encargo. Los CSV del glosario sirven para consultar sin ejecutar el script.
 
 La carpeta recursos/foucault incluye la base SQLite, los CSV y el script. El paquete usa el índice del Lexicon como referencia bibliográfica y contiene definiciones originales de trabajo.
+
+## Revisión de voz y pertinencia
+
+Pide «Usa revision-voz-y-pertinencia en modo reflexivo» o deja que el coordinador elija el modo. En ChatGPT, pega el prompt de PROMPT-VOZ-Y-PERTINENCIA.md con tu borrador y el ancla de voz.
+
+El script revisa TXT y Markdown con Python 3, y Word si está instalado python-docx. Devuelve indicios editoriales en JSON y admite varios términos temáticos.
+
+```bash
+python3 .agents/skills/revision-voz-y-pertinencia/scripts/revisar_pertinencia.py borrador.md --tema dominación --tema contraconducta
+```
