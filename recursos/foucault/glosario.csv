@@ -1,0 +1,118 @@
+id,tipo,titulo_en,termino_es,autor_entrada,pagina_inicio,pagina_fin,definicion_es,nivel
+1,concepto,Abnormal,Anormal,Dianna Taylor,3,9,"Clasificación que agrupa conductas o individuos problemáticos para prácticas médicas, jurídicas y disciplinarias.",V2
+2,concepto,Actuality,Actualidad,Erinn Gilson,10,12,Configuración histórica del presente que se convierte en objeto de una interrogación filosófica.,V2
+3,concepto,Archaeology,Arqueología,Gary Gutting,13,19,Método que describe las reglas históricas de formación y transformación de los discursos.,V2
+4,concepto,Archive,Archivo,Richard A. Lynch,20,23,Sistema histórico que regula la aparición y transformación de los enunciados.,V2
+5,concepto,Author,Autor,Harry A. Nethery IV,24,30,"Función que atribuye, agrupa y regula la circulación de ciertos discursos.",V2
+6,concepto,Biohistory,Biohistoria,Eduardo Mendieta,31,36,Investigación de las interacciones históricas entre los procesos vitales y las prácticas humanas.,V2
+7,concepto,Biopolitics,Biopolítica,Eduardo Mendieta,37,43,"Forma de gobierno que interviene en procesos colectivos de la vida, como la natalidad y la mortalidad.",V2
+8,concepto,Biopower,Biopoder,Eduardo Mendieta,44,50,"Conjunto de poderes orientados a administrar la vida, desde el adiestramiento corporal hasta la regulación poblacional.",V2
+9,concepto,Body,Cuerpo,John Protevi,51,56,Superficie material donde las prácticas de poder inscriben hábitos y forman capacidades.,V2
+10,concepto,Care,Cuidado de sí,Stephanie Jenkins,57,60,Trabajo ético mediante el cual una persona transforma su relación consigo misma y con la verdad.,V2
+11,concepto,Christianity,Cristianismo,James Bernauer,61,63,Tradiciones en las que Foucault estudia el pastorado y las obligaciones de declarar la verdad sobre sí.,V2
+12,concepto,Civil Society,Sociedad civil,Paul Patton,64,67,Campo de relaciones que el gobierno liberal toma como referencia y cuya autonomía debe administrar.,V2
+13,concepto,Conduct,Conducta,Corey McCall,68,74,Modo de actuar y acción que orienta cómo actúan otros.,V2
+14,concepto,Confession,Confesión,James Bernauer,75,79,Práctica que vincula al sujeto con una verdad sobre sí al exigirle que la declare.,V2
+15,concepto,Contestation,Contestación,Leonard Lawlor,80,82,Impugnación que pone en cuestión los límites de una experiencia o de un discurso.,V2
+16,concepto,Control,Control,Jeffrey T. Nealon,83,86,"Regulación de conductas mediante vigilancia, seguimiento o ajustes continuos.",V2
+17,concepto,Critique,Crítica,Christopher Penfield,87,93,Práctica que interroga cómo nos gobiernan y qué verdades autorizan ese gobierno.,V2
+18,concepto,Death,Muerte,Arun Iyer,94,98,"Límite de la vida cuya función cambia entre la medicina clínica, la soberanía y el gobierno de las poblaciones.",V2
+19,concepto,Desire,Deseo,Margaret A. McLaren,99,101,Categoría mediante la cual ciertas prácticas históricas interpretan al sujeto y le exigen reconocerse.,V2
+20,concepto,Difference,Diferencia,Paul Patton,102,109,Variación histórica que el análisis puede describir sin reducirla a una identidad común.,V2
+21,concepto,Discipline,Disciplina,Devonya N. Havis,110,119,"Técnicas que organizan cuerpos, tiempos y movimientos para producir capacidades y obediencia.",V2
+22,concepto,Discourse,Discurso,Richard A. Lynch,120,125,"Conjunto de prácticas enunciativas que forman objetos, delimitan posiciones de sujeto y se rigen por regularidades históricas.",V2
+23,concepto,Dispositif (Apparatus),Dispositivo,Gilles Deleuze,126,132,"Red de prácticas, instituciones y saberes que adquiere una función estratégica en una coyuntura.",V2
+24,concepto,The Double,Doble,Ann V. Murphy,133,135,Figura que designa el desdoblamiento del ser humano moderno como objeto empírico y condición del conocimiento.,V2
+25,concepto,Ethics,Ética,Gary Gutting,136,142,Dimensión de la acción en la que una persona trabaja sobre sí para constituirse como sujeto moral.,V2
+26,concepto,Event,Acontecimiento,Erinn Gilson,143,146,Emergencia singular cuya explicación exige reconstruir las relaciones que la hicieron posible.,V2
+27,concepto,Experience,Experiencia,Kevin Thompson,147,152,"Configuración histórica en la que se articulan saberes, normas y formas de reconocerse como sujeto.",V2
+28,concepto,Finitude,Finitud,Ann V. Murphy,153,155,"Condición por la cual el ser humano moderno se comprende desde límites como la vida, el trabajo y el lenguaje.",V2
+29,concepto,Freedom,Libertad,Jana Sawicki,156,161,Campo de acciones posibles que permite responder dentro de relaciones de poder y practicar formas de transformación.,V2
+30,concepto,Friendship,Amistad,Joshua Kurdys,162,164,Relación que puede servir para inventar maneras de vivir y vincularse más allá de modelos establecidos.,V2
+31,concepto,Genealogy,Genealogía,Charles E. Scott,165,174,"Investigación histórica de contingencias, conflictos y prácticas que dieron forma a un problema del presente.",V2
+32,concepto,Governmentality,Gubernamentalidad,Todd May,175,181,"Análisis de racionalidades y técnicas de conducción de conductas, con especial atención al gobierno de poblaciones.",V2
+33,concepto,Hermeneutics,Hermenéutica,Pol van de Velde,182,186,"Interpretación mediante la cual se pretende descifrar un sentido latente, incluida la verdad que se atribuye al sujeto.",V2
+34,concepto,History,Historia,Judith Revel,187,199,Investigación de discontinuidades y transformaciones que permite interrogar la aparente necesidad del presente.,V2
+35,concepto,Historical a Priori,A priori histórico,Jeffrey T. Nealon,200,206,Condiciones históricas que hacen posible la existencia y el funcionamiento de ciertos enunciados.,V2
+36,concepto,Homosexuality,Homosexualidad,Nicolae Morar,207,211,Categoría histórica de identificación sexual que también puede convertirse en ocasión para inventar relaciones.,V2
+37,concepto,Human Sciences,Ciencias humanas,Samuel Talcott,212,216,Saberes modernos que toman al ser humano como objeto y enlazan conocimiento con prácticas de clasificación.,V2
+38,concepto,Institution,Institución,Robert Vallier,217,223,"Conjunto organizado de prácticas que estabiliza reglas, jerarquías y modos de intervenir en las conductas.",V2
+39,concepto,The Intellectual,Intelectual,Philippe Artières,224,225,Figura cuya intervención puede partir de un campo determinado de saber y de sus conflictos políticos.,V2
+40,concepto,Knowledge,Saber,Mary Beth Mader,226,235,"Campo de objetos, posiciones y reglas discursivas desde el que pueden constituirse conocimientos determinados.",V2
+41,concepto,Language,Lenguaje,Fred Evans,236,242,Campo histórico y material cuya autonomía y regularidades modifican la posición atribuida al sujeto.,V2
+42,concepto,Law,Derecho,Andrew Dilts,243,250,"Conjunto de prácticas jurídicas que se articula de modos variables con soberanía, disciplina y gobierno.",V2
+43,concepto,Liberalism,Liberalismo,Jared Hibbard-Swanson,251,253,Racionalidad de gobierno que interroga cuánto gobernar y regula las libertades que necesita para operar.,V2
+44,concepto,Life,Vida,Eduardo Mendieta,254,262,Conjunto de procesos vitales que entran en el cálculo del poder y transforman sus formas de intervención.,V2
+45,concepto,Literature,Literatura,Hugh J. Silverman,263,269,"Experiencia del lenguaje que puede alterar las relaciones habituales entre palabra, autor y sujeto.",V2
+46,concepto,Love,Amor,Margaret A. McLaren,270,272,Ámbito de relaciones y prácticas mediante el cual pueden estudiarse formas históricas de experiencia ética.,V2
+47,concepto,Madness,Locura,Paolo Savoia,273,280,"Objeto constituido históricamente mediante prácticas de separación, saber clínico e instituciones.",V2
+48,concepto,Man,Hombre,Alan D. Schrift,281,287,Figura epistémica moderna que aparece a la vez como objeto de saber y como sujeto que conoce.,V2
+49,concepto,Marxism,Marxismo,Bill Martin,288,294,"Tradición con la que Foucault discute al analizar la historia, la producción y la especificidad de las relaciones de poder.",V2
+50,concepto,Medicine,Medicina,Samuel Talcott,295,299,Conjunto de saberes e instituciones que hace visibles procesos corporales y extiende criterios de intervención social.,V2
+51,concepto,Monster,Monstruo,Nicolae Morar,300,303,Figura que reúne una infracción atribuida a la naturaleza y un problema para las clasificaciones jurídicas.,V2
+52,concepto,Multiplicity,Multiplicidad,Erinn Gilson,304,307,Pluralidad de relaciones y fuerzas cuya organización histórica puede describirse sin postular un principio único.,V2
+53,concepto,Nature,Naturaleza,Luca Paltrinieri,308,314,"Referencia histórica que delimita lo que ciertas prácticas políticas o científicas tratan como espontáneo, necesario o regulable.",V2
+54,concepto,Normalization,Normalización,Ladelle McWhorter,315,321,"Operación que mide, ordena y corrige conductas mediante normas o distribuciones de regularidad.",V2
+55,concepto,Outside,Afuera,David-Olivier Gougelet,322,326,Límite desde el que ciertas experiencias del lenguaje desplazan la posición de un sujeto soberano.,V2
+56,concepto,Painting (and Photography),Pintura y fotografía,Gary Shapiro,327,333,"Prácticas visuales que permiten investigar cómo una época organiza miradas, objetos y modos de representación.",V2
+57,concepto,Parrēsia,Parresía,Corey McCall,334,336,"Práctica de decir francamente lo que se tiene por verdadero, asumiendo el riesgo que ese decir comporta.",V2
+58,concepto,Phenomenology,Fenomenología,Leonard Lawlor,337,344,"Tradición interrogada por Foucault en torno a la experiencia, el sentido y la prioridad del sujeto.",V2
+59,concepto,Philosophy,Filosofía,Miguel de Beistegui,345,355,Actividad crítica que examina las condiciones del pensamiento presente y puede transformar la relación con lo que se piensa.,V2
+60,concepto,Plague,Peste,David-Olivier Gougelet,356,358,Episodio y esquema de gestión que permiten estudiar la distribución disciplinaria de personas y espacios.,V2
+61,concepto,Pleasure,Placer,Margaret A. McLaren,359,363,Dimensión corporal y relacional que puede explorarse mediante prácticas distintas de la identificación por el deseo.,V2
+62,concepto,Politics,Política,Amy Allen,364,369,Campo de conflictos e intervenciones en el que se disputan las formas de gobierno y sus efectos.,V2
+63,concepto,Population,Población,Ladelle McWhorter,370,376,Realidad colectiva que se vuelve objeto de saber y blanco de intervenciones por sus regularidades vitales.,V2
+64,concepto,Power,Poder,Judith Revel,377,385,Relación en la que unas acciones estructuran el campo de acciones posibles de otros.,V2
+65,concepto,Practice,Práctica,Brad Stone,386,391,"Modo históricamente organizado de hacer, decir o conducirse que puede servir de unidad de análisis.",V2
+66,concepto,Prison,Prisión,Philippe Artières,392,393,Institución que combina encierro y disciplina y participa en la producción de la delincuencia como objeto.,V2
+67,concepto,Prison Information Group (GIP),Grupo de Información sobre las Prisiones,Leonard Lawlor,394,398,Colectivo que buscó hacer públicas las experiencias carcelarias comunicadas por personas directamente afectadas.,V2
+68,concepto,Problematization,Problematización,Colin Koopman,399,403,Proceso por el cual ciertas prácticas o conductas llegan a plantearse como problemas de pensamiento.,V2
+69,concepto,Psychiatry,Psiquiatría,Chloë Taylor,404,410,"Campo de saber e intervención que establece relaciones de autoridad mediante diagnóstico, tratamiento y organización institucional.",V2
+70,concepto,Psychoanalysis,Psicoanálisis,Adrian Switzer,411,418,"Práctica de interpretación que Foucault examina por sus conexiones con la sexualidad, la confesión y la verdad.",V2
+71,concepto,Race (and Racism),Raza y racismo,Robert Bernasconi,419,423,Formas históricas de diferenciación que pueden organizar jerarquías y exponer diferencialmente a grupos a la muerte.,V2
+72,concepto,Reason,Razón,C. G. Prado,424,428,Conjunto variable de racionalidades cuyas condiciones y exclusiones pueden investigarse históricamente.,V2
+73,concepto,Religion,Religión,James Bernauer,429,431,"Campo de prácticas de verdad, obediencia y transformación de sí que Foucault examina en contextos específicos.",V2
+74,concepto,Resistance,Resistencia,Joanna Oksala,432,437,Prácticas que disputan la manera de ejercer el poder desde el campo de relaciones en que este opera.,V2
+75,concepto,Revolution,Revolución,Mark Kelly,438,442,Ruptura política cuyo análisis requiere atender a las prácticas de gobierno y a sus transformaciones posteriores.,V2
+76,concepto,Self,Sí mismo,Lynne Huffer,443,448,"Relación que el sujeto establece consigo mediante ejercicios, obligaciones y prácticas de verdad.",V2
+77,concepto,Sex,Sexo,Olivia Custer,449,455,Categoría que reúne funciones corporales y significados bajo una unidad producida en el dispositivo de sexualidad.,V2
+78,concepto,Sovereignty,Soberanía,Banu Bargu,456,465,"Forma de poder que articula autoridad jurídica, obediencia y el derecho de disponer de la vida.",V2
+79,concepto,Space,Espacio,Stuart Elden,466,471,"Organización material de lugares y distancias que condiciona la visibilidad, la circulación y la intervención.",V2
+80,concepto,Spirituality,Espiritualidad,Edward McGushin,472,476,Transformaciones de sí que ciertas tradiciones consideran necesarias para acceder a la verdad.,V2
+81,concepto,State,Estado,Mark Kelly,477,481,Configuración histórica que puede analizarse a partir de las prácticas de gobierno que la sostienen.,V2
+82,concepto,Statement,Enunciado,Richard A. Lynch,482,485,Función que da existencia discursiva a una expresión al ligarla con un campo histórico de uso.,V2
+83,concepto,Strategies (and Tactics),Estrategias y tácticas,John Nale,486,489,Modos de organizar acciones y aprovechar posiciones en un campo móvil de relaciones de poder.,V2
+84,concepto,Structuralism,Estructuralismo,Patrick Singy,490,495,Corriente con la que se vinculó a Foucault por su atención a regularidades impersonales del discurso.,V2
+85,concepto,Subjectification,Subjetivación,Todd May,496,502,Procesos por los cuales las personas llegan a constituirse y a reconocerse como sujetos.,V2
+86,concepto,"Technology (of Discipline, Governmentality, and Ethics)",Tecnologías de poder y de sí,Paul Patton,503,508,"Conjuntos de procedimientos que configuran conductas, organizan poblaciones o transforman la relación consigo.",V2
+87,concepto,Transgression,Transgresión,Allan Stoekl,509,516,Experiencia de franquear un límite que se hace perceptible en el propio acto de cruzarlo.,V2
+88,concepto,Truth,Verdad,Don T. Deere,517,527,Campo de procedimientos y obligaciones que permiten distinguir lo verdadero y vincular al sujeto con ello.,V2
+89,concepto,Violence,Violencia,Joanna Oksala,528,533,"Acción directa sobre cuerpos o cosas que fuerza, destruye o cierra posibilidades de respuesta.",V2
+90,concepto,The Visible,Lo visible,Luca Paltrinieri,534,539,Campo históricamente organizado de lo que puede aparecer ante una mirada y convertirse en objeto de saber.,V2
+91,concepto,War,Guerra,John Protevi,540,548,Modelo que permite examinar el poder como conflicto y cuya capacidad explicativa Foucault reconsidera.,V2
+92,nombre,Louis Althusser (1918–1990),Louis Althusser,Warren Montag,549,554,Interlocutor del contexto marxista francés con quien se pueden comparar las críticas del sujeto y de la ideología.,V2
+93,nombre,The Ancients (Stoics and Cynics),"Antiguos, estoicos y cínicos",Frédéric Gros,555,559,Escuelas que ofrecen a Foucault materiales para estudiar ejercicios de sí y formas arriesgadas de decir verdad.,V2
+94,nombre,Georges Bataille (1897–1962),Georges Bataille,Shannon Winnubst,560,562,Referente para pensar la transgresión y las experiencias que ponen al sujeto ante sus límites.,V2
+95,nombre,Xavier Bichat (1771–1802),Xavier Bichat,Patrick Singy,563,566,Médico cuya investigación de tejidos y de la muerte permite estudiar la formación de la mirada clínica.,V2
+96,nombre,Ludwig Binswanger (1881–1966),Ludwig Binswanger,Paolo Savoia,567,571,Psiquiatra cuyo análisis existencial del sueño motivó un trabajo temprano de Foucault.,V2
+97,nombre,Maurice Blanchot (1907–2003),Maurice Blanchot,Kas Saghai,572,576,"Escritor cuya obra orienta la reflexión sobre el afuera, el lenguaje y la desaparición del sujeto hablante.",V2
+98,nombre,Henri de Boulainvilliers (1658–1722),Henri de Boulainvilliers,Robert Bernasconi,577,579,Figura en el estudio foucaultiano del discurso histórico de la guerra y la división social.,V2
+99,nombre,Georges Canguilhem (1904–1995),Georges Canguilhem,Samuel Talcott,580,587,Filósofo e historiador de las ciencias cuyo trabajo sobre normas y conceptos médicos orienta problemas de Foucault.,V2
+100,nombre,Gilles Deleuze (1925–1995),Gilles Deleuze,Paul Patton,588,594,Interlocutor y lector de Foucault que desarrolla el alcance analítico de los dispositivos.,V2
+101,nombre,Jacques Derrida (1930–2004),Jacques Derrida,Samir Haddad,595,601,Interlocutor cuyo desacuerdo con Foucault examina el lugar de Descartes en la historia de la locura.,V2
+102,nombre,René Descartes (1596–1650),René Descartes,Edward McGushin,602,608,"Figura en el debate sobre razón, locura y las condiciones modernas para que el sujeto acceda a la verdad.",V2
+103,nombre,Sigmund Freud (1856–1939),Sigmund Freud,Adrian Switzer,609,615,Interlocutor para examinar las prácticas de interpretación y la formación del sujeto sexual.,V2
+104,nombre,Jürgen Habermas (1929–),Jürgen Habermas,Amy Allen,616,623,Crítico de Foucault que pregunta por las bases normativas de la genealogía y sus pretensiones de validez.,V2
+105,nombre,Georg Wilhelm Friedrich Hegel (1770–1831),Georg Wilhelm Friedrich Hegel,Kevin Thompson,624,629,"Referencia para discutir continuidades históricas, dialéctica y la posibilidad de una historia total.",V2
+106,nombre,Martin Heidegger (1889–1976),Martin Heidegger,David Webb,630,638,"Antecedente filosófico para situar preguntas foucaultianas sobre finitud, historicidad y crítica del sujeto.",V2
+107,nombre,Jean Hyppolite (1907–1968),Jean Hyppolite,Leonard Lawlor,639,640,Maestro e interlocutor cuya lectura de Hegel forma parte del contexto intelectual de Foucault.,V2
+108,nombre,Immanuel Kant (1724–1804),Immanuel Kant,Marc Djaballah,641,651,Interlocutor para investigar las condiciones del saber y formular una interrogación crítica sobre la actualidad.,V2
+109,nombre,Niccolò Machiavelli (1469–1527),Niccolò Machiavelli,David-Olivier Gougelet,652,654,Figura que ayuda a distinguir la conservación del principado de las racionalidades del gobierno.,V2
+110,nombre,Maurice Merleau-Ponty (1907–1961),Maurice Merleau-Ponty,Federico Leoni,655,661,"Interlocutor fenomenológico para pensar el cuerpo, la experiencia y la relación entre percepción y saber.",V2
+111,nombre,Friedrich Nietzsche (1844–1901),Friedrich Nietzsche,Alan D. Schrift,662,668,Referencia para la genealogía y para una historia de valores atenta a contingencias y conflictos.,V2
+112,nombre,Plato (428–347 BCE),Platón,Frédéric Gros,669,673,"Fuente antigua para estudiar el cuidado de sí y las relaciones entre verdad, filosofía y gobierno.",V2
+113,nombre,Pierre Rivière (1815–1840),Pierre Rivière,Jean-François Bert,674,675,Autor de una memoria cuya lectura colectiva permite examinar el cruce de discursos judiciales y médicos.,V2
+114,nombre,Raymond Roussel (1877–1933),Raymond Roussel,Timothy O’Leary,676,679,Escritor que permite investigar procedimientos del lenguaje y su relación con la obra.,V2
+115,nombre,Jean-Paul Sartre (1905–1980),Jean-Paul Sartre,Thomas R. Flynn,680,688,"Interlocutor para entender las controversias francesas en torno al sujeto, el humanismo y la función intelectual.",V2
+116,nombre,William Shakespeare (1564–1616),William Shakespeare,Andrew Cutrofello,689,692,Referencia literaria que permite examinar representaciones históricas de la locura y otros motivos.,V2
+117,nombre,Carl von Clausewitz (1780–1831),Carl von Clausewitz,Mark Kelly,693,694,Teórico militar cuya fórmula sobre guerra y política Foucault invierte para explorar un modelo de poder.,V2
