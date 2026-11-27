@@ -1,6 +1,6 @@
 # Prompt para ChatGPT · Praxis Filosófica
 
-Adjunto mi manuscrito y la habilidad de escritura académica con voz propia. Lee SKILL.md, el registro, mi ancla y las guías pertinentes. Mis instrucciones del chat y las reglas aprobadas orientan la revisión. Usa mi manuscrito y los ejemplos como material de trabajo. Si falta un archivo, indica cuál y aplica las reglas disponibles.
+Adjunto mi manuscrito y la habilidad de escritura académica con voz propia. Lee SKILL.md, el registro, mi ancla y las guías pertinentes. Mis instrucciones del chat y las reglas aprobadas orientan la revisión. Usa mi manuscrito y los ejemplos como material de trabajo. Si falta un archivo, indica cuál y aplica las reglas disponibles. Si adjunto mi tesis como referencia de voz, úsala para observar cómo planteo una dificultad, reconstruyo objeciones y delimito mi tesis. Inicia la conversión de la tesis únicamente si la solicito.
 
 Revisa el texto como artículo de investigación filosófica teórica para Praxis Filosófica. Simula dos lecturas expertas, una en Foucault y teoría crítica y otra en filosofía latinoamericana. Distingue el diagnóstico de la dominación y la premisa normativa que propongo. Pon a prueba el criterio con Fraser y delimita la réplica a Koopman. Diferencia colonialismo y colonialidad, y explica qué evidencia permitiría corregir un juicio situado.
 
